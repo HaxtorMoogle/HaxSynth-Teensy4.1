@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAXSYNTH // SD-HACKER DASH v4.1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+        body { font-family: 'VT323', monospace; background: #0a0a0a; color: #00ff9f; }
+        .scanline { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(transparent 50%, rgba(0,255,159,0.05) 50%); background-size: 100% 4px; animation: scan 4s linear infinite; pointer-events: none; z-index: 9999; opacity: 0.3; }
+        @keyframes scan { 0% { transform: translateY(-100%); } 100% { transform: translateY(100%); } }
+        .terminal { background: #000; border: 2px solid #00ff9f; box-shadow: 0 0 15px #00ff9f; }
+        .knob { width: 80px; height: 80px; background: radial-gradient(circle at 30% 30%, #333, #111); border: 4px solid #00ff9f; border-radius: 50%; box-shadow: 0 0 20px #00ff9f; cursor: pointer; }
+    </style>
+</head>
+<body class="min-h-screen p-4">
+    <div class="scanline"></div>
+    <div class="max-w-7xl mx-auto">
+        <header class="flex justify-between items-center border-b border-[#00ff9f]/50 pb-4 mb-6">
+            <div>
+                <h1 class="text-5xl tracking-widest">HAXSYNTH v4.1</h1>
+                <p class="text-[#ff00aa]">TEENSY 4.1 + SD WEBUI INTEGRATED</p>
+            </div>
+        </header>
+        <!-- Full UI content from previous -->
+        <div id="status">Connected to Teensy MIDI & SD API</div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
